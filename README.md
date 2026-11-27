@@ -37,3 +37,6 @@ Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn and Plotly
 
 ### Author
 
+www.linkedin.com/in/igbagbo-akintoye-5344a7ba
+
+
