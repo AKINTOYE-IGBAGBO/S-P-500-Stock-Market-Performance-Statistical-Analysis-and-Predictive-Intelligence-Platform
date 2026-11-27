@@ -24,7 +24,7 @@ Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn and Plotly
 
 ### KPI definitions
 
-
+[KPI](https://github.com/AKINTOYE-IGBAGBO/S-P-500-Stock-Market-Performance-Statistical-Analysis-and-Predictive-Intelligence-Platform/blob/main/S%20%26%20P%20500%20KPI%20Definitions.docx)
 ### Data cleaning 
 
 
