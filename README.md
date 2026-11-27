@@ -34,6 +34,8 @@ Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn and Plotly
 
 ### Major Insights
 
+[Insights](https://github.com/AKINTOYE-IGBAGBO/S-P-500-Stock-Market-Performance-Statistical-Analysis-and-Predictive-Intelligence-Platform/blob/main/S%20%26%20P%20500%20(21014-2017)%20BUSINESS%20INSIGHTS.docx)
+
 
 ### Author
 
